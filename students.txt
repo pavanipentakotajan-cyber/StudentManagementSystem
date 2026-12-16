@@ -1,0 +1,3 @@
+101|pavani|CSM|19|99.0
+102|charan|csm|19|99.0
+202|vinitha|ECE|18|97.0
